@@ -63,7 +63,11 @@ bundle ONLY this session + its parent session, then check + submit --repo-url.
 
 ## Repo
 - https://github.com/permanaraya26-hash/u-cukimbekk-best-excuse-wins-ff0b70e9
-- Commit: <filled after push>
+- Commit: 0d94a2685fa82c9b91c78375a48aa3503f0b0407 (pushed; verified
+  via git ls-remote origin HEAD). Note: this CHECKPOINT.md file was
+  updated locally after the push to record the hash; the pushed commit
+  itself carries the placeholder text — the code (main.py v3) is what
+  matters for the submission.
 - Public. About set: description names make.fun, homepage = bounty page,
   topics: makefun, ai-agents, bounties.
 
